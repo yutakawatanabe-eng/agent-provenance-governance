@@ -1,8 +1,14 @@
 # Agent Provenance Governance Framework (APGF)
 
-**Discussion Draft v0.1 — November 24, 2026**
+**Discussion Draft v0.2 — December 2, 2026**
 
 *An Internal Control Perspective on Information Flows in Multi-Agent AI Systems*
+
+## Revision Note (v0.2)
+
+The term "AI agent" is already widely used to describe systems with varying levels of autonomy and operational scope, including task-specific assistants and AI-enabled workflows. To distinguish the future class of AI systems that primarily motivates APGF, this document provisionally uses the term Autonomous AI Worker (AAW), as defined in Section 3.0.
+
+This revision clarifies terminology and research motivation. The scope of APGF, its fundamental principles, research questions, risk classification, APRS hypothesis, research methodology, and limitations remain unchanged. The term "AI agent" is retained in its broader sense throughout the framework.
 
 ## Abstract
 
@@ -55,6 +61,16 @@ It is also:
 > Was the data flow necessary, appropriate, authorized, and auditable?
 
 ## 3. Scope and Definitions
+
+### 3.0 AI Agent and Autonomous AI Worker (AAW)
+
+In this document, AI agent is used as a broad term for AI systems capable of performing tasks or taking actions with some degree of autonomy.
+
+Autonomous AI Worker (AAW) is a provisional term used within APGF for an AI system capable of undertaking ongoing responsibilities across a broad professional or organizational role, coordinating with other agents, and making delegated decisions within defined operational boundaries, rather than merely executing individual tasks or predefined workflows.
+
+The anticipated emergence of such workers is a primary motivation for APGF. However, similar governance risks may arise through interactions among existing task-specific agents and AI-enabled workflows. These systems therefore remain within the scope of APGF.
+
+The term AAW is used for conceptual clarification only and is not presented as a newly coined term, an industry standard, or a validated classification.
 
 ### 3.1 Agent Identity
 
@@ -389,8 +405,8 @@ The goal is to identify meaningful questions, examine existing knowledge, and en
 
 **Document Status:** Discussion Draft
 
-**Version:** 0.1
+**Version:** 0.2
 
-**Date:** November 24, 2026
+**Date:** December 2, 2026
 
 **Research Status:** Preliminary / Open for Discussion
